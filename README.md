@@ -1,6 +1,6 @@
 # Abdelqader Al-Salem | Personal Portfolio
 
-### Software Engineer • Junior Network Engineer • Aspiring AI Engineer
+### Software Engineer | AI Solutions & Technical Presales
 
 **[🌐 Live Portfolio](https://abdelqader.dev) | [💻 GitHub](https://github.com/AbdelAlSalem) | [🔗 LinkedIn](https://www.linkedin.com/in/abdelqader-al-salem-1bb22b366/)**
 
@@ -8,11 +8,9 @@
 
 ## 👋 About Me
 
-I'm Abdelqader Al-Salem, a Software Engineering graduate from Üsküdar University in Istanbul, Türkiye, with a passion for building practical solutions across software development, networking, and artificial intelligence.
+I'm Abdelqader Al-Salem. I graduated from Üsküdar University in July 2026 with a B.Sc. in Software Engineering and a GPA of 3.64/4.00.
 
-My work combines full-stack development, network troubleshooting, and AI-powered applications. I enjoy turning complex technical challenges into reliable, user-friendly solutions.
-
-Born in Saudi Arabia and currently based in Istanbul, I'm pursuing engineering opportunities in both Türkiye and Saudi Arabia, particularly Jeddah.
+I build AI applications for internal document search, healthcare administration and Cisco network support. My experience in full-stack development, automation and client-facing sales forms the basis for my interest in enterprise AI solutions and technical presales.
 
 ## 🚀 About This Portfolio
 
@@ -50,36 +48,36 @@ The website requires no frontend framework, backend server, or external API to r
 
 ## 💼 Featured Projects
 
-### 1. NetPilot AI — Network Troubleshooting Assistant
+### 1. AskMyDocs AI — Document Intelligence Assistant
 
-An AI-assisted network troubleshooting platform that analyzes Cisco CLI output, correlates diagnostic evidence, and provides structured troubleshooting guidance.
+A bilingual RAG assistant that uses semantic search and multilingual embeddings to answer questions about internal documents with page citations.
 
-**Technologies:** React, TypeScript, Node.js, Cisco Networking, LLM Tool Calling, Groq API
+- [Live Demo](https://ask-my-docs-ai.vercel.app/)
+- [GitHub Repository](https://github.com/AbdelAlSalem/AskMyDocs-AI)
+
+### 2. ClinicFlow AI — Healthcare Administration Assistant
+
+A bilingual AI receptionist proof of concept that uses Groq tool calling, FastAPI and SQLite to manage appointments with staff approval. The demo uses synthetic data.
+
+- [Live Demo](https://clinic-flow-ai-sand.vercel.app/)
+- [GitHub Repository](https://github.com/AbdelAlSalem/ClinicFlow-AI)
+
+### 3. NetPilot AI — Network Troubleshooting Assistant
+
+An IT support platform that analyzes Cisco CLI output and correlates evidence across devices to produce diagnostics. It can use a privately configured Groq agent.
 
 - [Live Demo](https://netpilot-ai.onrender.com/)
 - [GitHub Repository](https://github.com/AbdelAlSalem/netpilot-ai)
 
-### 2. Full-Stack Notes Application
+### 4. Full-Stack Notes Application
 
-A full-stack notes management application with RESTful CRUD APIs and relational database persistence.
-
-**Technologies:** React, TypeScript, Express.js, Prisma, PostgreSQL
+A React and TypeScript notes app with Node.js and Express REST APIs backed by Prisma and PostgreSQL.
 
 [GitHub Repository](https://github.com/AbdelAlSalem/fullstack-notes-app)
 
-### 3. Real Estate Web Application
+### 5. Resit Exam Declaration System
 
-A responsive property-browsing interface featuring listing details, favorites, and booking-oriented views.
-
-**Technologies:** React, JavaScript, Responsive Web Design
-
-[GitHub Repository](https://github.com/AbdelAlSalem/Real-Estate-Website)
-
-### 4. Resit Exam Declaration System
-
-A role-based university application designed to support students, instructors, and faculty administrators in resit examination processes.
-
-**Technologies:** Django, Web Development, Role-Based Interfaces
+A Django application with separate resit exam interfaces for students, instructors and faculty secretaries.
 
 [GitHub Repository](https://github.com/AbdelAlSalem/Software-Project-Management-)
 
@@ -90,7 +88,7 @@ A role-based university application designed to support students, instructors, a
 - `app.js` — Interactive navigation, content panels, and photo gallery
 - `favicon.svg` — Website icon
 - `assets/photos/` — Portfolio photographs
-- `assets/` — Downloadable CV and supporting assets
+- `assets/Abdelqader_Al-Salem_AI_Presales_CV.docx` — Downloadable CV
 - `netlify.toml` — Netlify deployment configuration
 - `README.md` — Project documentation
 
@@ -130,9 +128,9 @@ The production website uses a custom domain with HTTPS.
 
 ## 📬 Contact
 
-I'm open to software engineering, networking, and AI opportunities, as well as technical collaborations.
+I'm open to software engineering, AI solutions and technical presales roles across Saudi Arabia.
 
-**Location:** Istanbul, Türkiye | Jeddah, Saudi Arabia | Open to EMEA
+**Location** · Jeddah, Saudi Arabia
 
 **Email:** a.mhd.alsalem@gmail.com
 
@@ -145,5 +143,3 @@ I'm open to software engineering, networking, and AI opportunities, as well as t
 ---
 
 **Designed & developed by Abdelqader Al-Salem © 2026**
-
-*Building practical technology at the intersection of Software Engineering, Networking, and AI.*

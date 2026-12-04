@@ -3,7 +3,7 @@
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
   const icon = (name) => `<svg aria-hidden="true"><use href="#ic-${name}"/></svg>`;
-  const cvFilename = 'Abdelqader_Al-Salem_CV.docx';
+  const cvFilename = 'Abdelqader_Al-Salem_AI_Presales_CV.docx';
   const cvUrl = `assets/${cvFilename}`;
   const gh = 'https://github.com/AbdelAlSalem';
   const linkedin = 'https://www.linkedin.com/in/abdelqader-al-salem-1bb22b366/';
@@ -42,21 +42,21 @@
           <p class="deck-hint">Swipe to explore · Tap a photo to enlarge</p>
         </div>
         <div class="about-content">
-          ${header('The person behind the projects', "Who's Abdelqader?", 'Software Engineer · Networks · AI')}
-          <p class="about-meta">Jeddah, Saudi Arabia · Istanbul, Türkiye · Open to EMEA</p>
+          ${header('The person behind the projects', "Who's Abdelqader?", 'Software Engineer | AI Solutions &amp; Technical Presales')}
+          <p class="about-meta">Jeddah, Saudi Arabia · Open to roles across KSA</p>
           <div class="about-profile">
-            <p class="prose">I’m a <strong>Software Engineering graduate from Üsküdar University</strong> with a passion for building useful technology — from polished user interfaces and full-stack applications to AI-assisted network diagnostics.</p>
-            <p class="prose">I work with <strong>React, TypeScript, Node.js, PostgreSQL, and REST APIs</strong>. My networking foundation includes Cisco routing and switching, subnetting and Azure networking; I’m also learning how to design evidence-backed AI agents that solve real technical problems.</p>
-            <p class="prose">Outside coding, I’ve worked directly with clients in real estate consulting and co-founded a software startup. Those experiences helped me connect engineering decisions with what people actually need.</p>
+            <p class="prose">I graduated from <strong>Üsküdar University with a B.Sc. in Software Engineering and a GPA of 3.64/4.00</strong>. I’ve built applied AI tools for internal document search, appointment workflows and network support using LLM agents, retrieval-augmented generation (RAG) and tool calling.</p>
+            <p class="prose">I develop <strong>REST APIs and system integrations</strong> alongside full-stack applications. My infrastructure training covers Cisco routing and switching, subnetting and Azure networking.</p>
+            <p class="prose">Co-founding a software startup and working in consultative real estate sales taught me to gather client requirements, present suitable solutions, explain trade-offs and negotiate.</p>
           </div>
           <div class="feature-grid">
-            ${feature('code','Full-stack development','React · TypeScript · Node.js · PostgreSQL')}
-            ${feature('layers','Networking','Cisco · Routing & switching · Azure')}
-            ${feature('sparkles','AI & agents','LLM tools · Retrieval · Diagnostics')}
-            ${feature('briefcase','Client-facing work','Consulting · Communication · Problem solving')}
+            ${feature('code','Full-stack development','React · Node.js · REST APIs · Integrations')}
+            ${feature('layers','Networking','Cisco · Routing and switching · Azure')}
+            ${feature('sparkles','Applied AI & automation','LLM agents · RAG · Tool calling')}
+            ${feature('briefcase','Client-facing work','Requirements gathering · Solution presentation')}
           </div>
           <p class="kicker">Currently focused on</p>
-          <p class="prose">Growing as a software and networking engineer, building practical AI tools, and pursuing engineering opportunities in both Istanbul and Jeddah, with a strong interest in working in Saudi Arabia.</p>
+          <p class="prose">I’m pursuing AI solutions engineering and technical presales roles in Saudi Arabia, with an interest in building enterprise AI proofs of concept around customer needs.</p>
           <div class="dialog-cta-row"><button class="action-primary" data-open="projects">${icon('cpu')} See my projects</button><a class="action-secondary" href="${cvUrl}" download="${cvFilename}">${icon('download')} Download CV</a></div>
         </div>
       </section>`;
@@ -64,11 +64,11 @@
     experience() {
       return `<section>${header('My journey','Experience','A mix of engineering, product-building and real client work.','briefcase')}
         <div class="timeline">
-          <article class="timeline-card"><div class="timeline-date">Jan 2026 — Apr 2026</div><h3>Co-Founder & Software Engineer</h3><div class="timeline-org">Dardeshly · Startup</div><p>Co-founded a WhatsApp marketing product for restaurants, real-estate professionals and e-commerce teams. Built React interfaces and Node.js API integrations and explored ways to turn customer workflows into a practical digital product.</p></article>
-          <article class="timeline-card"><div class="timeline-date">Jun 2024 — Sep 2024</div><h3>Front-End Developer Intern</h3><div class="timeline-org">Futeric · Amman, Jordan</div><p>Developed responsive React interfaces, improved performance and cross-browser behavior, and collaborated with the team using an Agile development workflow.</p></article>
-          <article class="timeline-card"><div class="timeline-date">Jul 2025 — Nov 2026</div><h3>Real Estate Sales Consultant</h3><div class="timeline-org">Property Experts Pazarlama · Türkiye</div><p>Advise clients on property options, understand their requirements, explain trade-offs, negotiate and follow up throughout the sales process. I’ve learned to communicate technical and complex information clearly, build trust and make decisions with customer needs in mind.</p></article>
+          <article class="timeline-card"><div class="timeline-date">Jan 2026 — Apr 2026</div><h3>Co-Founder & Software Engineer</h3><div class="timeline-org">Dardeshly</div><p>Co-founded a WhatsApp marketing product for restaurants, real estate businesses and e-commerce teams. Built React interfaces and Node.js integrations to support their business workflows.</p></article>
+          <article class="timeline-card"><div class="timeline-date">Jun 2024 — Sep 2024</div><h3>Front-End Developer Intern</h3><div class="timeline-org">Futeric · Amman, Jordan</div><p>Developed responsive React interfaces, resolved performance and cross-browser issues, and collaborated with an Agile engineering team.</p></article>
+          <article class="timeline-card"><div class="timeline-date">Jul 2025 — Nov 2026</div><h3>Real Estate Sales Consultant</h3><div class="timeline-org">Property Experts Pazarlama</div><p>Assessed client needs, presented suitable property options and explained trade-offs. Negotiated with clients and managed follow-up throughout the sales process.</p></article>
         </div>
-        <div class="highlight-panel"><div class="highlight-top"><span class="highlight-icon">${icon('sparkles')}</span><h3>Engineering meets people</h3></div><p>I enjoy the space between code and communication: discovering a real need, designing a solution, and making sure it works for the people using it.</p></div>
+        <div class="highlight-panel"><div class="highlight-top"><span class="highlight-icon">${icon('sparkles')}</span><h3>From requirements to prototypes</h3></div><p>I bring what I learned in sales about understanding client needs and explaining trade-offs to building AI proofs of concept that demonstrate a workflow.</p></div>
         <div class="dialog-cta-row"><button data-open="projects" class="action-primary">${icon('layers')} Explore projects</button><button data-open="contact" class="action-secondary">${icon('mail')} Get in touch</button></div>
       </section>`;
     },
@@ -83,35 +83,35 @@
         <div class="project-actions">${links.map(([label, url]) => `<a href="${url}" target="_blank" rel="noopener noreferrer">${label} ${icon('arrow')}</a>`).join('')}</div>
       </article>`;
       return `<section>${header('Built & shipped','Featured Projects','Selected work in software engineering, networking and AI.','cpu')}
-        <div class="highlight-panel"><div class="highlight-top"><span class="highlight-icon">${icon('layers')}</span><h3>NetPilot AI</h3></div><p><strong>AI-powered network troubleshooting assistant.</strong> A React/TypeScript and Node.js platform that parses Cisco CLI output, correlates evidence across devices and generates troubleshooting guidance. It includes rule-based diagnostics and an optional, privately configured tool-calling AI agent.</p>
+        <div class="highlight-panel"><div class="highlight-top"><span class="highlight-icon">${icon('layers')}</span><h3>NetPilot AI</h3></div><p><strong>Network Troubleshooting Assistant</strong> · 2026. An AI-powered platform for IT support that analyzes Cisco CLI output and correlates evidence across devices. It produces evidence-backed diagnostics and can use a privately configured Groq agent to assist with troubleshooting.</p>
           <div class="dialog-cta-row"><a class="action-primary" href="https://netpilot-ai.onrender.com/" target="_blank" rel="noopener noreferrer">${icon('arrow')} Live demo</a><a class="action-secondary" href="https://github.com/AbdelAlSalem/netpilot-ai" target="_blank" rel="noopener noreferrer">${icon('github')} Source code</a></div>
         </div>
         <div class="project-grid">
           ${project('layers', 'AskMyDocs AI',
-            'Answers questions about PDFs in English and Arabic using retrieval-augmented generation (RAG), multilingual semantic search and Groq. It combines evidence across pages and cites its sources by page. The public demo uses ONNX embeddings and precomputed vectors for a synthetic document. The full local app uses ChromaDB and Sentence Transformers.',
-            ['React', 'TypeScript', 'Python', 'FastAPI', 'RAG', 'Groq API', 'ONNX'],
+            'A bilingual RAG assistant that answers questions about internal documents in English and Arabic. It uses semantic search and multilingual embeddings to find relevant passages and cites source pages so staff can verify answers.',
+            ['Python', 'FastAPI', 'RAG', 'Semantic Search', 'Multilingual Embeddings', 'Groq API'],
             [['Live Demo', 'https://ask-my-docs-ai.vercel.app/'], ['GitHub', 'https://github.com/AbdelAlSalem/AskMyDocs-AI']],
-            'AI-Powered Document Intelligence Assistant')}
+            'Document Intelligence Assistant')}
           ${project('calendar', 'ClinicFlow AI',
-            'An English and Arabic AI receptionist with nine validated tools to check availability, prepare bookings for staff approval, reschedule and cancel appointments. It uses SQLite for analytics and double-booking prevention. The public portfolio demo is limited to simulated administration with synthetic data and isolated sessions. Local validation passed 160 automated tests.',
-            ['React', 'TypeScript', 'Python', 'FastAPI', 'SQLite', 'Groq API', 'AI Agents', 'Function Calling'],
+            'A bilingual AI receptionist proof of concept that uses Groq tool calling to check availability and manage appointments with staff approval. It uses synthetic data to show how a clinic could automate routine administration and keep staff in control of booking decisions.',
+            ['Python', 'FastAPI', 'SQLite', 'Groq API', 'AI Agents', 'Tool Calling'],
             [['Live Demo', 'https://clinic-flow-ai-sand.vercel.app/'], ['GitHub', 'https://github.com/AbdelAlSalem/ClinicFlow-AI']],
-            'AI-Powered Healthcare Administration Assistant')}
-          ${project('code','Full-Stack Notes Application','A complete notes experience with create, read, update and delete APIs backed by a persistent relational database.','React · TypeScript · Express · Prisma · PostgreSQL', [['GitHub', 'https://github.com/AbdelAlSalem/fullstack-notes-app']])}
-          ${project('cap','Resit Exam Declaration System','Role-based student, instructor and faculty secretary interfaces for declaring and administering resit examinations.','Django · Web application · Education systems', [['GitHub', 'https://github.com/AbdelAlSalem/Software-Project-Management-']])}
-          ${project('sparkles','Dardeshly','An entrepreneurial product concept for WhatsApp-driven communication and marketing, built with front-end and API work.','React · Node.js · Product design', [])}
+            'Healthcare Administration Assistant')}
+          ${project('code','Full-Stack Notes Application','Built in 2025. Users can create, view, edit and delete notes through a React and TypeScript interface. Node.js and Express provide REST APIs, with Prisma and PostgreSQL handling storage.','React · TypeScript · Node.js · Express · Prisma · PostgreSQL', [['GitHub', 'https://github.com/AbdelAlSalem/fullstack-notes-app']])}
+          ${project('cap','Resit Exam Declaration System','Built in 2025. Django interfaces give students, instructors and faculty secretaries separate tools for declaring and administering resit exams.','Django · Role-based interfaces', [['GitHub', 'https://github.com/AbdelAlSalem/Software-Project-Management-']])}
+          ${project('sparkles','Dardeshly','A WhatsApp marketing product for restaurants, real estate businesses and e-commerce teams. React interfaces and Node.js integrations supported customer workflows.','React · Node.js · System integration', [])}
         </div>
-        <p class="subtle-note">NetPilot’s public demo supports its demo features; optional private AI capabilities require an appropriately configured provider API key.</p>
+        <p class="subtle-note">NetPilot’s public demo includes rule-based diagnostics. The private Groq agent requires a configured API key.</p>
         <div class="dialog-cta-row"><button data-open="skills" class="action-secondary">${icon('code')} My toolkit</button><button data-open="contact" class="action-primary">${icon('mail')} Work together</button></div>
       </section>`;
     },
     skills() {
       return `<section>${header('What I work with','Skills & Tools','Technologies I use, study and build with.','layers')}
-        <div class="skill-group"><h3>Frontend & application development</h3><div class="skill-list">${['JavaScript (ES6+)','TypeScript','React','HTML5','CSS3','Responsive design','REST APIs'].map(t => tag(t)).join('')}</div></div>
-        <div class="skill-group"><h3>Backend & data</h3><div class="skill-list">${['Node.js','Express','PostgreSQL','Prisma ORM','Git / GitHub'].map(t => tag(t,'green')).join('')}</div></div>
-        <div class="skill-group"><h3>Networks & cloud</h3><div class="skill-list">${['IPv4 / IPv6','TCP/IP','Subnetting','VLANs','Routing & switching','Cisco Packet Tracer','Azure networking'].map(t => tag(t,'purple')).join('')}</div></div>
-        <div class="skill-group"><h3>AI, security & tools</h3><div class="skill-list">${['LLM tool calling','Groq API integration','Retrieval-augmented generation (RAG)','Evidence retrieval','AI agent workflows','Splunk searches & alerts','Python fundamentals'].map(t => tag(t,'orange')).join('')}</div></div>
-        <div class="highlight-panel"><div class="highlight-top"><span class="highlight-icon">${icon('cpu')}</span><h3>How I learn</h3></div><p>Through projects, targeted training and hands-on labs. NetPilot AI brings my software, networking and AI interests together in one deployed product.</p></div>
+        <div class="skill-group"><h3>Artificial Intelligence & Automation</h3><div class="skill-list">${['LLMs','AI Agents','RAG','Tool Calling','Semantic Search','Multilingual Embeddings','Groq API','Python','FastAPI'].map(t => tag(t)).join('')}</div></div>
+        <div class="skill-group"><h3>Software Engineering</h3><div class="skill-list">${['React','TypeScript','Node.js','Express','REST APIs','SQLite','PostgreSQL','Prisma','Git & GitHub'].map(t => tag(t,'green')).join('')}</div></div>
+        <div class="skill-group"><h3>Networking & Infrastructure</h3><div class="skill-list">${['Cisco Networking','TCP/IP','IPv4/IPv6','VLANs','Routing and Switching','Subnetting','Cisco Packet Tracer','Azure Networking','Splunk'].map(t => tag(t,'purple')).join('')}</div></div>
+        <div class="skill-group"><h3>Technical Presales & Client Skills</h3><div class="skill-list">${['Requirements Gathering','Client Needs Assessment','Solution Presentation','Consultative Sales','Client Communication','Negotiation','AI Proof-of-Concept Development'].map(t => tag(t,'orange')).join('')}</div></div>
+        <div class="highlight-panel"><div class="highlight-top"><span class="highlight-icon">${icon('cpu')}</span><h3>Skills in practice</h3></div><p>My AI projects demonstrate how to automate document lookup, route appointment requests for staff approval and triage Cisco network issues.</p></div>
         <div class="dialog-cta-row"><button class="action-primary" data-open="projects">${icon('arrow')} View projects</button><button class="action-secondary" data-open="education">${icon('cap')} Education & certificates</button></div>
       </section>`;
     },
@@ -120,24 +120,24 @@
         <div class="education-big"><div class="header-icon">${icon('cap')}</div><div class="eyebrow">Graduated July 2026</div><h3>B.Sc. Software Engineering</h3><p>Üsküdar University · Istanbul, Türkiye</p><div class="grade">GPA 3.64 / 4.00</div></div>
         <p class="kicker">Certifications & learning</p>
         <div class="certificate">${icon('award')}<div><strong>Microsoft Applied Skills</strong><p>Configure secure access to your workloads using Azure networking · September 2026</p></div></div>
-        <div class="certificate">${icon('award')}<div><strong>Cisco Networking Academy</strong><p>Network Technician Career Path Exam, networking fundamentals, network support & security, Packet Tracer, Introduction to Cybersecurity and Python Essentials 1 · 2026. CCNA training ongoing.</p></div></div>
+        <div class="certificate">${icon('award')}<div><strong>Cisco Networking Academy · 2026</strong><p>Network Technician Career Path Exam, Network Support &amp; Security: Network Addressing and Basic Troubleshooting, Networking Devices and Initial Configuration, Networking Basics, Getting Started with Cisco Packet Tracer, Introduction to Cybersecurity and Python Essentials 1. CCNA training is ongoing.</p></div></div>
         <div class="certificate">${icon('award')}<div><strong>Splunk eLearning</strong><p>Intro to Splunk, Using Fields, Scheduling Reports & Alerts, and Visualizations · May–June 2026</p></div></div>
-        <div class="certificate">${icon('award')}<div><strong>Professional workshop</strong><p>AI & Emotional Intelligence for Inclusive Decision-Making · January 2026</p></div></div>
+        <div class="certificate">${icon('award')}<div><strong>Prospects Development Services workshop</strong><p>AI &amp; Emotional Intelligence for Inclusive Decision-Making · January 2026</p></div></div>
         <div class="dialog-cta-row"><a class="action-primary" href="${cvUrl}" download="${cvFilename}">${icon('download')} Download full CV</a><button data-open="skills" class="action-secondary">${icon('layers')} View skills</button></div>
       </section>`;
     },
     location() {
-      return `<section>${header('Jeddah · Istanbul','Location & Mobility','Born in Saudi Arabia · Building my career across Türkiye and Saudi Arabia.','location')}
+      return `<section>${header('Jeddah, Saudi Arabia','Location & Mobility','Open to roles across Saudi Arabia.','location')}
         <div class="location-gallery"><img src="${photoUrl('bosphorus-night.webp')}" alt="Abdelqader overlooking the illuminated Bosphorus bridge"><img src="${photoUrl('giza-visit.webp')}" alt="Abdelqader at the Great Sphinx in Egypt"></div>
-        <p class="prose"><strong>Born and raised in Saudi Arabia, I am currently based in Jeddah, Saudi Arabia.</strong> I graduated with a Bachelor's degree in Software Engineering from <strong>Üsküdar University in Istanbul, Türkiye</strong>. My international academic background and strong connection to Saudi Arabia have shaped my professional ambitions. I am actively seeking opportunities in <strong>Software Engineering, Network Engineering, and Artificial Intelligence</strong>, with a strong focus on contributing to Saudi Arabia's growing technology sector. I am also open to opportunities and collaborations across the EMEA region.</p>
-        <p class="prose">I hold <strong>Turkish and Jordanian passports</strong>, along with a <strong>valid Saudi Iqama</strong>, allowing me flexibility in pursuing regional career opportunities. I communicate in <strong>Arabic (native)</strong> and <strong>English (advanced)</strong>, with beginner proficiency in <strong>Turkish</strong>. I bring a multicultural perspective, strong adaptability, and a commitment to continuous learning and professional growth.</p>
-        <div class="pill-row"><span class="info-pill">${icon('location')} Jeddah, Saudi Arabia</span><span class="info-pill">${icon('briefcase')} Istanbul, Türkiye</span><span class="info-pill">${icon('globe')} Open to EMEA</span></div>
+        <p class="prose">I’m based in <strong>Jeddah, Saudi Arabia</strong>, and open to software engineering, applied AI and technical presales roles across the Kingdom. I earned my Software Engineering degree at <strong>Üsküdar University in Istanbul, Türkiye</strong>.</p>
+        <p class="prose">I hold <strong>Turkish and Jordanian passports</strong> and a <strong>Saudi Iqama</strong>. I speak <strong>Arabic at native proficiency</strong>, <strong>English at advanced proficiency</strong> and <strong>Turkish at beginner proficiency</strong>.</p>
+        <div class="pill-row"><span class="info-pill">${icon('location')} Jeddah, Saudi Arabia</span><span class="info-pill">${icon('briefcase')} Saudi Iqama holder</span><span class="info-pill">${icon('globe')} Open to roles across KSA</span></div>
         <div class="dialog-cta-row"><button data-open="contact" class="action-primary">${icon('mail')} Let's talk opportunities</button><button data-open="about" class="action-secondary">${icon('user')} More about me</button></div>
       </section>`;
     },
     contact() {
-      return `<section>${header('Say hello',"Let's build something useful",'Open to engineering opportunities, collaborations and interesting problems.','mail')}
-        <div class="contact-box"><div class="header-icon">${icon('sparkles')}</div><h3>Have a project or an opportunity?</h3><p>Whether it’s a software role, a networking challenge, or an AI idea, I’d love to hear what you’re building.</p>
+      return `<section>${header('Say hello',"Let's build something useful",'Open to software engineering, AI solutions and technical presales roles.','mail')}
+        <div class="contact-box"><div class="header-icon">${icon('sparkles')}</div><h3>Have a project or an opportunity?</h3><p>I’d like to hear how your team is using AI to improve internal workflows or solve customer problems.</p>
           <div class="email-compose-actions">
             <a class="action-primary" href="${composeInGmail}" target="_blank" rel="noopener noreferrer">${icon('mail')} Send me an email (Gmail)</a>
             <a class="action-secondary" href="${composeInOutlook}" target="_blank" rel="noopener noreferrer">Outlook ${icon('arrow')}</a>
@@ -152,7 +152,7 @@
           <a class="contact-link" href="tel:+966571164399"><span class="round-icon">${icon('phone')}</span><span><strong>+966 57 116 4399</strong><small>Call me</small></span>${icon('arrow')}</a>
           <button type="button" class="contact-link copy-email" id="copyEmail"><span class="round-icon">${icon('copy')}</span><span><strong>Copy email address</strong><small>One click to copy</small></span>${icon('copy')}</button>
         </div>
-        <div class="contact-footer">Jeddah, Saudi Arabia · Istanbul, Türkiye · Open to EMEA</div>
+        <div class="contact-footer">Jeddah, Saudi Arabia · Open to roles across KSA</div>
       </section>`;
     },
   };
