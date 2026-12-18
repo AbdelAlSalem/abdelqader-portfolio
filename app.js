@@ -73,9 +73,9 @@
       </section>`;
     },
     projects() {
-      const project = (symbol, title, description, stack, links, subtitle = '') => `<article class="project-card">
+      const project = (symbol, title, description, stack, links, subtitle = '', status = 'Live') => `<article class="project-card">
         <div class="project-card-top"><div class="project-symbol">${icon(symbol)}</div><h3>${title}</h3></div>
-        ${subtitle ? `<div><p><strong>${subtitle}</strong></p><p class="project-meta">Live · 2026</p></div>` : ''}
+        ${subtitle ? `<div><p><strong>${subtitle}</strong></p><p class="project-meta">${status} · 2026</p></div>` : ''}
         <p>${description}</p>
         ${Array.isArray(stack)
           ? `<div class="skill-list project-tags">${stack.map(technology => tag(technology)).join('')}</div>`
@@ -87,6 +87,11 @@
           <div class="dialog-cta-row"><a class="action-primary" href="https://netpilot-ai.onrender.com/" target="_blank" rel="noopener noreferrer">${icon('arrow')} Live demo</a><a class="action-secondary" href="https://github.com/AbdelAlSalem/netpilot-ai" target="_blank" rel="noopener noreferrer">${icon('github')} Source code</a></div>
         </div>
         <div class="project-grid">
+          ${project('sparkles', 'VoiceOps AI',
+            'An open-source bilingual voice AI platform supporting Arabic and English conversations using locally hosted AI models. It combines speech recognition, speech synthesis, RAG, persistent caller memory, MCP, function calling, confirmation-gated appointment workflows and automated agent evaluations. Reduced median time to first browser audio by 61.9% and p95 latency by 79.3% in controlled benchmarks.',
+            ['Python', 'FastAPI', 'React', 'TypeScript', 'Ollama', 'Faster-Whisper', 'Piper', 'RAG', 'ChromaDB', 'WebSockets', 'MCP', 'Function Calling'],
+            [['Project Overview', 'https://abdelalsalem.github.io/VoiceOps-AI/'], ['GitHub', 'https://github.com/AbdelAlSalem/VoiceOps-AI']],
+            'Local-First Conversational Voice AI Platform', 'Local-first')}
           ${project('layers', 'AskMyDocs AI',
             'A bilingual RAG assistant that answers questions about internal documents in English and Arabic. It uses semantic search and multilingual embeddings to find relevant passages and cites source pages so staff can verify answers.',
             ['Python', 'FastAPI', 'RAG', 'Semantic Search', 'Multilingual Embeddings', 'Groq API'],
@@ -107,11 +112,11 @@
     },
     skills() {
       return `<section>${header('What I work with','Skills & Tools','Technologies I use, study and build with.','layers')}
-        <div class="skill-group"><h3>Artificial Intelligence & Automation</h3><div class="skill-list">${['LLMs','AI Agents','RAG','Tool Calling','Semantic Search','Multilingual Embeddings','Groq API','Python','FastAPI'].map(t => tag(t)).join('')}</div></div>
-        <div class="skill-group"><h3>Software Engineering</h3><div class="skill-list">${['React','TypeScript','Node.js','Express','REST APIs','SQLite','PostgreSQL','Prisma','Git & GitHub'].map(t => tag(t,'green')).join('')}</div></div>
+        <div class="skill-group"><h3>Artificial Intelligence & Automation</h3><div class="skill-list">${['LLMs','AI Agents','RAG','Tool Calling','Semantic Search','Multilingual Embeddings','Groq API','Python','FastAPI','Ollama','Local LLM Inference','Speech-to-Text','Text-to-Speech','Conversational AI','Voice AI','Model Context Protocol (MCP)','AI Agent Evaluation'].map(t => tag(t)).join('')}</div></div>
+        <div class="skill-group"><h3>Software Engineering</h3><div class="skill-list">${['React','TypeScript','Node.js','Express','REST APIs','SQLite','PostgreSQL','Prisma','Git & GitHub','WebSockets','Webhooks','Performance Optimization'].map(t => tag(t,'green')).join('')}</div></div>
         <div class="skill-group"><h3>Networking & Infrastructure</h3><div class="skill-list">${['Cisco Networking','TCP/IP','IPv4/IPv6','VLANs','Routing and Switching','Subnetting','Cisco Packet Tracer','Azure Networking','Splunk'].map(t => tag(t,'purple')).join('')}</div></div>
         <div class="skill-group"><h3>Technical Presales & Client Skills</h3><div class="skill-list">${['Requirements Gathering','Client Needs Assessment','Solution Presentation','Consultative Sales','Client Communication','Negotiation','AI Proof-of-Concept Development'].map(t => tag(t,'orange')).join('')}</div></div>
-        <div class="highlight-panel"><div class="highlight-top"><span class="highlight-icon">${icon('cpu')}</span><h3>Skills in practice</h3></div><p>My AI projects demonstrate how to automate document lookup, route appointment requests for staff approval and triage Cisco network issues.</p></div>
+        <div class="highlight-panel"><div class="highlight-top"><span class="highlight-icon">${icon('cpu')}</span><h3>Skills in practice</h3></div><p>My AI projects demonstrate how to automate document lookup, route appointment requests for staff approval and triage Cisco network issues. VoiceOps AI demonstrates bilingual voice automation, local AI deployment and performance benchmarking.</p></div>
         <div class="dialog-cta-row"><button class="action-primary" data-open="projects">${icon('arrow')} View projects</button><button class="action-secondary" data-open="education">${icon('cap')} Education & certificates</button></div>
       </section>`;
     },
